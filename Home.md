@@ -2,6 +2,8 @@
 
 **Standby Translator** (`v1.1.0`) is a privacy-first Chrome Manifest V3 extension for instant word, sentence, and progressive full-article translation powered **100% locally** by your own **Ollama** or **`llama.cpp` (`llama-server`)** models — with zero cloud APIs, zero telemetry, and zero API keys.
 
+👉 **[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/nooffddalligebmejbhoallgcemjfopi)**
+
 ---
 
 ## Documentation Index

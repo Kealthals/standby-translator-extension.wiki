@@ -6,13 +6,17 @@ Standby Translator runs entirely against a local LLM server (**Ollama** or **`ll
 
 ## 1. Install the Extension
 
-### Option A: From a GitHub Release ZIP
+### Option A: Chrome Web Store (Recommended)
+Install directly from the official Chrome Web Store listing:
+- **[Standby Translator on Chrome Web Store](https://chromewebstore.google.com/detail/nooffddalligebmejbhoallgcemjfopi)**
+
+### Option B: From a GitHub Release ZIP
 1. Download the latest `standby-translator-x.y.z.zip` from [Releases](https://github.com/Kealthals/standby-translator-extension/releases) and extract it to a permanent folder.
 2. Open Chrome and navigate to `chrome://extensions/`.
 3. Enable **Developer mode** in the top-right corner.
 4. Click **Load unpacked** and select the extracted folder.
 
-### Option B: From Cloned Repository Source
+### Option C: From Cloned Repository Source
 1. Clone the repository:
    ```bash
    git clone https://github.com/Kealthals/standby-translator-extension.git
